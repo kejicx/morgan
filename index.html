@@ -5,6 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Morgan's Website</title>
     <style>
+@font-face {
+    font-family: 'Yujian';
+    src: url('https://ccwmoran.pages.dev/yujian.woff2?v=2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+    unicode-range: U+4E0D, U+4E16, U+4F60, U+5728, U+5CE5, U+5D58, U+5FF1, U+606F, U+613F, U+70ED, U+754C, U+7684, U+91CC, U+957F, U+9752;
+}
+
 *,
 *::before,
 *::after {
@@ -16,10 +25,23 @@
 html, body {
     width: 100%;
     height: 100%;
-    background: #000000;
-    color: #ffffff;
+    color: #16321f;
     font-family: 'Courier New', Courier, monospace;
     scroll-behavior: smooth;
+}
+
+html {
+    background-color: #ffffff;
+}
+
+body {
+    background-color: #ffffff;
+    background-image:
+        radial-gradient(circle at 12% 16%, rgba(74, 144, 255, 0.30) 0%, rgba(74, 144, 255, 0) 45%),
+        radial-gradient(circle at 88% 22%, rgba(72, 199, 142, 0.30) 0%, rgba(72, 199, 142, 0) 45%),
+        radial-gradient(circle at 50% 88%, rgba(255, 214, 102, 0.38) 0%, rgba(255, 214, 102, 0) 55%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 .starfield {
@@ -54,32 +76,33 @@ html, body {
 .page-1 { justify-content: center; text-align: center; }
 
 .main-title {
-    color: #a5d296;
-    font-size: clamp(2.4rem, 8vw, 4.8rem);
-    font-weight: 700;
-    letter-spacing: 0.04em;
+    color: #0f6b4f;
+    font-family: 'Yujian', 'Kaiti SC', 'STKaiti', 'KaiTi', serif;
+    font-size: clamp(3.2rem, 12vw, 9rem);
+    font-weight: 400;
+    letter-spacing: 0;
     margin-bottom: 0.6rem;
-    text-shadow: 0 0 30px rgba(165, 210, 150, 0.15);
+    line-height: 1.5;
 }
 
 .subtitle-wrapper {
     min-height: 3rem;
     font-size: clamp(1rem, 2.5vw, 1.6rem);
-    color: #ffffff;
+    color: #1c3a2a;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 0.1em;
     white-space: pre-wrap;
     word-break: break-word;
-    text-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
+    text-shadow: 0 0 20px rgba(28, 58, 42, 0.06);
 }
 
 .subtitle-wrapper .cursor {
     display: inline-block;
     width: 0.04em;
     height: 1.2em;
-    background: #ffffff;
+    background: #1c3a2a;
     animation: blink 0.7s step-end infinite;
     margin-left: 0.04em;
     vertical-align: text-bottom;
@@ -105,20 +128,20 @@ html, body {
 .about-text {
     font-size: clamp(1.1rem, 2.8vw, 1.8rem);
     line-height: 2.2;
-    color: #ffffff;
+    color: #1f3327;
     white-space: pre-wrap;
     word-break: break-word;
     max-width: 100%;
     text-align: left;
     padding: 0 0.5rem;
-    text-shadow: 0 0 20px rgba(255, 255, 255, 0.06);
+    text-shadow: 0 0 20px rgba(31, 51, 39, 0.05);
 }
 
 .about-text .cursor {
     display: inline-block;
     width: 0.04em;
     height: 1.2em;
-    background: #ffffff;
+    background: #1f3327;
     animation: blink 0.7s step-end infinite;
     margin-left: 0.04em;
     vertical-align: text-bottom;
@@ -131,15 +154,15 @@ html, body {
 }
 
 .footer-link a {
-    color: #a5d296;
+    color: #127a55;
     text-decoration: none;
-    border-bottom: 1px solid rgba(165, 210, 150, 0.35);
+    border-bottom: 1px solid rgba(18, 122, 85, 0.35);
     transition: border-color 0.3s, color 0.3s;
 }
 
 .footer-link a:hover {
-    color: #b8e0a8;
-    border-bottom-color: #b8e0a8;
+    color: #0f6b4f;
+    border-bottom-color: #0f6b4f;
 }
 
 .scroll-hint {
@@ -147,7 +170,7 @@ html, body {
     bottom: 1.6rem;
     left: 50%;
     transform: translateX(-50%);
-    color: rgba(255, 255, 255, 0.2);
+    color: rgba(22, 50, 31, 0.28);
     font-size: 0.75rem;
     letter-spacing: 0.2em;
     animation: fadePulse 2.4s ease-in-out infinite;
@@ -168,7 +191,7 @@ html, body {
 }
 
 @media (max-height: 600px) {
-    .main-title { font-size: clamp(1.8rem, 6vw, 2.8rem); }
+    .main-title { font-size: clamp(2.4rem, 8vw, 5.5rem); }
     .subtitle-wrapper { font-size: clamp(0.85rem, 2vw, 1.2rem); min-height: 2rem; }
     .about-text { font-size: clamp(0.95rem, 2.2vw, 1.4rem); line-height: 2; }
     .footer-link { margin-top: 1.2rem; padding-bottom: 0.5rem; font-size: clamp(0.8rem, 1.8vw, 1.1rem); }
@@ -180,7 +203,7 @@ html, body {
 
     <div class="scroll-container">
         <section class="page page-1">
-            <h1 class="main-title">Welcome to Morgan's website</h1>
+            <h1 class="main-title">愿你在峥嵘长青的世界里热忱不息</h1>
             <div class="subtitle-wrapper" id="subtitle">
                 <span class="cursor"></span>
             </div>
@@ -219,7 +242,6 @@ class Starfield {
 
   start() {
     if (!this.canvas || !this.context) return;
-    this.canvas.style.backgroundColor = "black";
     window.addEventListener("resize", this.onResize, { passive: true });
     document.addEventListener("visibilitychange", this.onVisibilityChange);
     this.resize();
@@ -242,38 +264,38 @@ class Starfield {
     while (this.stars.length < starCount) this.stars.push(this.createStar());
   }
 
-	  createStar() {
-	    const colors = [
-	      {r: 165, g: 210, b: 150},
-	      {r: 92, g: 160, b: 92}
-	    ];
-	    const color = colors[Math.floor(Math.random() * colors.length)];
-	    return {
-	      x: this.width * (0.1 + 0.8 * Math.random()),
-	      y: this.height * (0.1 + 0.8 * Math.random()),
-	      z: Math.max(1, this.focalDistance * Math.random()),
-	      color: color
-	    };
-	  }
+  createStar() {
+    const colors = [
+      {r: 47, g: 107, b: 191},
+      {r: 32, g: 138, b: 96}
+    ];
+    const color = colors[Math.floor(Math.random() * colors.length)];
+    return {
+      x: this.width * (0.1 + 0.8 * Math.random()),
+      y: this.height * (0.1 + 0.8 * Math.random()),
+      z: Math.max(1, this.focalDistance * Math.random()),
+      color: color
+    };
+  }
 
-	  resetStar(star) {
-	    const colors = [
-	      {r: 165, g: 210, b: 150},
-	      {r: 92, g: 160, b: 92}
-	    ];
-	    star.color = colors[Math.floor(Math.random() * colors.length)];
-	    star.x = this.width * (0.1 + 0.8 * Math.random());
-	    star.y = this.height * (0.1 + 0.8 * Math.random());
-	    star.z = Math.max(1, this.focalDistance * Math.random());
-	  }
+  resetStar(star) {
+    const colors = [
+      {r: 47, g: 107, b: 191},
+      {r: 32, g: 138, b: 96}
+    ];
+    star.color = colors[Math.floor(Math.random() * colors.length)];
+    star.x = this.width * (0.1 + 0.8 * Math.random());
+    star.y = this.height * (0.1 + 0.8 * Math.random());
+    star.z = Math.max(1, this.focalDistance * Math.random());
+  }
 
-	  drawParticle(x, y, size, opacity, color) {
-	    const ctx = this.context;
-	    ctx.beginPath();
-	    ctx.arc(x, y, Math.max(1, size), 0, Math.PI * 2);
-	    ctx.fillStyle = `rgba(${color.r}, ${color.g}, ${color.b}, ${opacity})`;
-	    ctx.fill();
-	  }
+  drawParticle(x, y, size, opacity, color) {
+    const ctx = this.context;
+    ctx.beginPath();
+    ctx.arc(x, y, Math.max(1, size), 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(${color.r}, ${color.g}, ${color.b}, ${opacity})`;
+    ctx.fill();
+  }
 
   render(time) {
     const deltaFactor = Math.min(2, (time - this.lastTime || 16.67) / 16.67);
@@ -295,7 +317,7 @@ class Starfield {
       if (visible) {
         const size = scale * 0.6 + 0.5;
         const opacity = 1 - 0.7 * (star.z / this.focalDistance);
-	        this.drawParticle(x, y, size, opacity, star.color);
+        this.drawParticle(x, y, size, opacity, star.color);
       } else {
         this.resetStar(star);
       }
@@ -362,6 +384,7 @@ if (canvas) new Starfield(canvas).start();
 
     const subtitleEl = document.getElementById("subtitle");
     function fetchAndType() {
+        const FALLBACK = "欢迎来到Morgan的网站～";
         const url = "https://stefanie.ccwmoran.top/";
         fetch(url, { mode: "cors", cache: "no-cache" })
             .then(function(response) {
@@ -370,20 +393,16 @@ if (canvas) new Starfield(canvas).start();
             })
             .then(function(text) {
                 const trimmed = text.trim();
-                if (trimmed === "") {
-                    typewriter(subtitleEl, "✨ 来自 stefanie.ccwmoran.top 的问候 ✨", 120);
-                } else {
-                    typewriter(subtitleEl, trimmed, 120);
-                }
+                typewriter(subtitleEl, trimmed || FALLBACK, 120);
             })
             .catch(function(err) {
                 console.warn("fetch failed:", err.message);
-                typewriter(subtitleEl, "✨ Hello, welcome to Morgan's world! ✨", 120);
+                typewriter(subtitleEl, FALLBACK, 120);
             });
     }
 
     const aboutText = document.getElementById("aboutText");
-    const morganText = "Morgan是CCWMORAN工作室的室长，住在浙江省杭州市，\n喜欢编程、数码、播音主持、孙燕姿。\n是一个巨蟹座的中学生，欢迎和我做朋友啊～";
+    const morganText = "Morgan是CCWMORAN工作室的室长，住在浙江省杭州市，\n喜欢编程、数码、播音主持、孙燕姿。\n是一个巨蟹座的中学生，欢迎和我做朋友～";
 
     let secondPageTriggered = false;
     function startSecondPageType() {
